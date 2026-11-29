@@ -19,7 +19,7 @@
     --background: #ffffff;
     --surface: #ffffff;
     --surface-muted: #f3f3f3;
-    --text: #1a1a1a;
+    --text: #000000;
     --muted: #5a5a5a;
     --line: #e5e5e5;
     --border: #e5e5e5;
@@ -242,6 +242,14 @@ main.content {
     text-align: center;
     margin-right: 8px;
     vertical-align: -0.1em;
+}
+
+.plain-list2 {
+    margin: 0 0 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--muted);
 }
 
 hr {
