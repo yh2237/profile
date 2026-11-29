@@ -11,20 +11,20 @@ export const linkbar = [
     ],
   },
   {
-    label: 'SERVER',
-    href: '/server',
-    items: [
-      { label: 'ABOUT', href: '/server' },
-      { label: 'STATUS', href: '/status' },
-    ],
-  },
-  {
     label: 'PROJECTS',
     href: '/projects',
     items: [
       { label: 'UtauTTS', href: 'https://github.com/yh2237/UtauTTS', external: true },
       { label: '足立データベース', href: 'https://adachidb.net/', external: true },
       { label: '足立レイ読み上げBot', href: 'https://bot.adachidb.net/', external: true },
+    ],
+  },
+  {
+    label: 'SERVER',
+    href: '/server',
+    items: [
+      { label: 'ABOUT', href: '/server' },
+      { label: 'STATUS', href: '/status' },
     ],
   },
   {
