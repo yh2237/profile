@@ -211,12 +211,6 @@ main.content {
     font-size: 1rem;
 }
 
-.panel > h2,
-.readme-header {
-    padding-bottom: 6px;
-    border-bottom: 3px solid var(--accent);
-}
-
 .panel > h2 {
     margin-bottom: 16px;
 }
