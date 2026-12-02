@@ -1,0 +1,98 @@
+@font-face {
+    font-family: "Inter";
+    src: url("https://cdn.2237yh.net/fonts/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+:root {
+    --font-readme: "Inter", "WDXLLubrifontJPN", sans-serif;
+}
+
+body.lite-mode .github-readme {
+    font-family: var(--font-lite);
+}
+
+.readme-section {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+}
+
+.readme-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.content .readme-header h2 {
+    margin: 0;
+}
+
+.github-url {
+    font-size: 0.85rem;
+}
+
+.github-readme {
+    overflow-x: auto;
+    font-family: var(--font-readme);
+}
+
+.github-readme img {
+    max-width: 100%;
+    height: auto;
+}
+
+.github-readme pre,
+.github-readme table {
+    overflow-x: auto;
+}
+
+.github-readme table {
+    display: block;
+}
+
+.status-container {
+    margin-top: 24px;
+}
+
+.status-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 12px 0;
+}
+
+.status-item .label,
+.status-item .value {
+    flex: 0 0 48px;
+    color: var(--muted);
+}
+
+.status-item .label {
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.status-item .value {
+    font-size: 0.75rem;
+}
+
+.status-item .bar {
+    flex: 1 1 auto;
+    height: 8px;
+    overflow: hidden;
+    background: var(--surface-muted);
+    border: 1px solid;
+    border-color: var(--line-shadow) var(--line) var(--line) var(--line-shadow);
+}
+
+.status-item .fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent), var(--accent-light));
+    transition: width 0.5s ease;
+}
