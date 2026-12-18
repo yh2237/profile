@@ -1,5 +1,7 @@
 export const title = 'yh.contact'
 
+export const brand = { href: '/', logo: '/img/logo/yh.contact.png', favicon: '/img/favicon/yh.contact.png' }
+
 export const linkbar = [
   {
     label: 'PAGES',
@@ -51,6 +53,7 @@ export const copyright = '2024 yh'
 
 export default {
   title,
+  brand,
   linkbar,
   footerLinks,
   copyright,

@@ -2,8 +2,5 @@ node_modules/
 package-lock.json
 .env
 .cache/
-public/
-
-# package.json
-# dev.ts
-# tsconfig.json
+dist/
+.wrangler/

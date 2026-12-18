@@ -22,6 +22,6 @@ document.addEventListener("DOMContentLoaded", () => {
             target.innerHTML = window.marked.parse(md);
         })
         .catch(() => {
-            target.textContent = "README の読み込みに失敗しました。";
+            target.textContent = "READMEの読み込みに失敗しました (´・ω・｀)";
         });
 });
