@@ -1,13 +1,6 @@
-@font-face {
-    font-family: "Inter";
-    src: url("https://cdn.2237yh.net/fonts/Inter-VariableFont_opsz,wght.ttf") format("truetype");
-    font-style: normal;
-    font-weight: 100 900;
-    font-display: swap;
-}
-
 :root {
-    --font-readme: "Inter", "WDXLLubrifontJPN", sans-serif;
+    --font-readme: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+    --font-readme-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 }
 
 body.lite-mode .github-readme {
@@ -26,6 +19,9 @@ body.lite-mode .github-readme {
     align-items: baseline;
     justify-content: space-between;
     gap: 12px;
+    padding: 8px var(--body-indent) 6px;
+    color: var(--title-text);
+    background: var(--title-bg);
 }
 
 .content .readme-header h2 {
@@ -36,9 +32,24 @@ body.lite-mode .github-readme {
     font-size: 0.85rem;
 }
 
+.github-url a,
+.github-url a:visited {
+    color: var(--accent-dark);
+}
+
+.profile-container {
+    padding-inline: var(--body-indent);
+}
+
 .github-readme {
     overflow-x: auto;
     font-family: var(--font-readme);
+}
+
+.github-readme code,
+.github-readme kbd,
+.github-readme pre {
+    font-family: var(--font-readme-mono);
 }
 
 .github-readme img {
